@@ -1,12 +1,70 @@
-# React + Vite
+# Ricky & Morty App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Esta aplicación web te permite explorar personajes y ubicaciones del universo de Rick & Morty usando la API pública de Rick and Morty. Desarrollada con React y Vite.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Búsqueda de personajes por nombre
+- Visualización de tarjetas con información relevante de cada personaje
+- Paginación para navegar entre resultados
+- Visualización de ubicaciones
+- Indicador de carga de datos
 
-## Expanding the ESLint configuration
+## Instalación
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clona el repositorio:
+
+   ```bash
+   git clone <url-del-repositorio>
+   ```
+
+2. Instala las dependencias:
+
+   ```bash
+   npm install
+   ```
+
+3. Inicia la aplicación:
+
+   ```bash
+   npm run dev
+   ```
+
+## Estructura del proyecto
+
+```
+eslint.config.js
+index.html
+package.json
+README.md
+vite.config.js
+public/
+  rick-morty.jpg
+  vite.svg
+src/
+  App.css
+  App.jsx
+  index.css
+  main.jsx
+  assets/
+    react.svg
+  components/
+    CharacterCard.jsx
+    CharacterGrid.jsx
+    Header.jsx
+    LocationDisplay.jsx
+    Pagination.jsx
+    SearchForm.jsx
+    SectionLoader.jsx
+  services/
+    api.js
+```
+
+## Créditos
+
+- [API Rick and Morty](https://rickandmortyapi.com/)
+- Imágenes y recursos utilizados son propiedad de sus respectivos autores.
+
+## Licencia
+
+Este proyecto es solo para fines educativos.
